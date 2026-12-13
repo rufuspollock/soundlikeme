@@ -20,6 +20,14 @@ Nine projects matter. They sit on a spectrum from "one markdown file" to "skill 
 | [realrossmanngroup/no_ai_slop_writing_rules](https://github.com/realrossmanngroup/no_ai_slop_writing_rules) | CLAUDE.md + skills | One person's voice, derived from 513k words of their own corpus | Quantitative voice profile: number density, sentence-length variance, claim-then-proof paragraph shape |
 | [obra/the-elements-of-style](https://github.com/obra/the-elements-of-style) | thin SKILL + 71KB reference | Strunk, packaged as a skill | Explicit token warning + "dispatch a subagent to copyedit when context is tight" |
 
+### Commercial, closed entrants
+
+Not skills and not open source, so nothing to vendor, but worth tracking for their research.
+
+| Project | What it is | Standout idea |
+|---|---|---|
+| [Deft](https://deftwriting.com) (2026) | Fine-tuned writing models sold as API, console and per-company custom training. Proprietary "Distribution Fine-Tuning" post-training step; "DeftStyle" matches one person's style from a sample. | Publishes real measurement: distribution-level metrics (embedding MMD, token-rate L2, judge vs real human text), an idea-repetition metric, and the first published scores on PersonalBench (LUAR authorship embeddings). Full analysis and archived papers: [deft.md](deft.md). |
+
 Also relevant but not a skill: [Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) — the community-maintained canonical list. unslop has a `wiki_sync.py` that pulls from it.
 
 ## 2. What everyone agrees on
@@ -159,6 +167,8 @@ A worked head-to-head against humanizer on one document is in [humanizer-vs-soun
 - [theclaymethod/unslop](https://github.com/theclaymethod/unslop)
 - [realrossmanngroup/no_ai_slop_writing_rules](https://github.com/realrossmanngroup/no_ai_slop_writing_rules)
 - [obra/the-elements-of-style](https://github.com/obra/the-elements-of-style)
+- [Deft research](https://deftwriting.com/research) (closed; archived in [sources/deftwriting/](sources/deftwriting/))
+- [PersonalBench](https://github.com/yashsawant22/personalbench) (MIT; LUAR-based personal style benchmark)
 - [labarba/sciwrite](https://github.com/labarba/sciwrite)
 - [yzhao062/agent-style](https://github.com/yzhao062/agent-style)
 - [danielrosehill/My-Tone-Of-Voice](https://github.com/danielrosehill/My-Tone-Of-Voice)
