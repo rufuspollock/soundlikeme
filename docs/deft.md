@@ -2,7 +2,17 @@
 
 [Deft](https://deftwriting.com) (Dec 2026) is a new commercial entrant that publishes real measurement. It is closed: proprietary training algorithm, paid API and console, custom models trained per company. Nothing here can be vendored. But its three research write-ups measure things this repo has been arguing about by hand, and one points at an external benchmark.
 
-Full text of all three, the PDF and the figures is archived in [sources/deftwriting/](sources/deftwriting/). Quotes below come from that copy.
+Full text of all three, the PDF and the figures is archived in [sources/deftwriting/](sources/deftwriting/) in case the originals go offline. Quotes below come from that copy.
+
+## Our assessment in brief
+
+Worth tracking and worth learning from; not worth copying. The research is honest by the standards of company blogs: it publishes judge prompts, shows its baselines, and admits where it falls short. But it is one author, self-reported, with the algorithm undisclosed. What we take from it:
+
+- **AI judges prefer AI text, and Deft measured it.** Their judge rates frontier-model writing above the real human text almost every time. That puts a size on our worry that a Claude judge scoring Claude drafts is biased (§1).
+- **An outside style score, with limits.** On PersonalBench, prompted frontier models close about half the gap to a real second piece by the same author; Deft's tuned model closes two-thirds, but on its own training corpus, so the real gap is probably smaller (§2, §3). The benchmark writes its own prompts and uses other people as the floor, so it can cross-check our eval, not replace it.
+- **Their showcase samples make things up.** Invented facts and the sample author's friends imported into unrelated pieces, all rewarded by the style metric, all caught by our fabrication gate (§6). Deft is strong on surface style and weak on fidelity to the input, which is where soundlikeme should compete.
+- **Rates against a human-vs-human control.** The right test for a tell or a signature habit is how much it varies between real pieces, not whether it appears (§4).
+- **Their training setup is our eval's shape.** A standard recipe, so not proof our eval is valid, but a hint that LLM-written briefs could give us more test cases cheaply (§8).
 
 ## What Deft is
 

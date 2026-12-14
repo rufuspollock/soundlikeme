@@ -26,7 +26,7 @@ Not skills and not open source, so nothing to vendor, but worth tracking for the
 
 | Project | What it is | Standout idea |
 |---|---|---|
-| [Deft](https://deftwriting.com) (2026) | Fine-tuned writing models sold as API, console and per-company custom training. Proprietary "Distribution Fine-Tuning" post-training step; "DeftStyle" matches one person's style from a sample. | Publishes real measurement: distribution-level metrics (embedding MMD, token-rate L2, judge vs real human text), an idea-repetition metric, and the first published scores on PersonalBench (LUAR authorship embeddings). Full analysis and archived papers: [deft.md](deft.md). |
+| [Deft](https://deftwriting.com) (2026) | Fine-tuned writing models sold as API, console and per-company custom training. Proprietary "Distribution Fine-Tuning" post-training step; "DeftStyle" matches one person's style from a sample. | Publishes real measurement: distribution-level metrics (embedding MMD, token-rate L2, judge vs real human text), an idea-repetition metric, and the first published scores on PersonalBench (LUAR authorship embeddings). Our verdict: strong on surface style, weak on fidelity to the input (its own samples invent facts). Full analysis and archived papers: [deft.md](deft.md). |
 
 Also relevant but not a skill: [Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) — the community-maintained canonical list. unslop has a `wiki_sync.py` that pulls from it.
 
